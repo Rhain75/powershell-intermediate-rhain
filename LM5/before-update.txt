@@ -1,0 +1,13 @@
+
+SamAccountName Department Title                 OfficePhone
+-------------- ---------- -----                 -----------
+ajackson1      IT         IT Specialist         9205552710
+hgreen9        HR         HR Specialist         9205556439
+mallen7        Finance    Finance Specialist    9205558162
+mclark5        Marketing  Marketing Specialist  9205559722
+tclark15       IT         IT Specialist         9205554860
+rwhite5        Finance    Finance Specialist    9205555971
+swright11      Marketing  Marketing Specialist  9205553246
+athomas14      HR         HR Specialist         9205557704
+pharris2       Operations Operations Specialist 9205552478
+

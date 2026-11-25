@@ -1,0 +1,14 @@
+
+SamAccountName Department Title                        OfficePhone
+-------------- ---------- -----                        -----------
+ajackson1      IT         Senior Systems Administrator 9205552001
+hgreen9        HR         HR Manager                   9205552002
+mallen7        Finance    Senior Financial Analyst     9205552003
+mclark5        Marketing  Marketing Manager            9205552004
+pking15        Operations Operations Manager           9205552005
+tclark15       IT         Help Desk Supervisor         9205552006
+rwhite5        Finance    Accounting Manager           9205552007
+swright11      Marketing  Digital Marketing Specialist 9205552008
+athomas14      HR         HR Business Partner          9205552009
+pharris2       Operations Operations Coordinator II    9205552010
+
