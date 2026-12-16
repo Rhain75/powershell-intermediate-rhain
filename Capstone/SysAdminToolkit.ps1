@@ -88,8 +88,42 @@ function Update-EmployeeAccount {
 }
 
 function Disable-EmployeeAccount {
+    <#
+    Disables an employee account after confirmation.
+    #>
     param([string]$Username)
-    Write-Host "Coming in Task 6"
+
+    $user = Get-ADUser -Filter "SamAccountName -eq '$Username'" -Properties Department, Title, MemberOf
+    if (-not $user) { Write-Host "Account '$Username' not found."; return }
+
+    # Show the account info and current groups
+    $groups = ($user.MemberOf | ForEach-Object { (Get-ADGroup $_).Name }) -join "; "
+    $previous = if ($user.Enabled) { "Enabled" } else { "Disabled" }
+    Write-Host "Name:       $($user.Name)"
+    Write-Host "Department: $($user.Department)"
+    Write-Host "Title:      $($user.Title)"
+    Write-Host "Status:     $previous"
+    Write-Host "Groups:     $groups"
+
+    # Ask before making the change
+    if ((Read-Host "Disable this account? (Y/N)") -ne 'Y') { Write-Host "Cancelled. No changes made."; return }
+
+    Disable-ADAccount $Username
+
+    # Verify the account is disabled
+    $current = if ((Get-ADUser $Username).Enabled) { "Enabled" } else { "Disabled" }
+    Write-Host "Account is now: $current"
+
+    [PSCustomObject]@{
+        Username       = $Username
+        Department     = $user.Department
+        PreviousStatus = $previous
+        CurrentStatus  = $current
+        Groups         = $groups
+        Date           = Get-Date -Format 'yyyy-MM-dd HH:mm'
+    } | Export-Csv "$ReportFolder\offboarding-report.csv" -Append
+
+    Write-Host "Report saved to Reports\offboarding-report.csv"
 }
 
 function Export-ADAuditReport {
