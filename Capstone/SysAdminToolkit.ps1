@@ -213,10 +213,43 @@ function Get-DiskReport {
 }
 
 function Get-WindowsHealthAudit {
-    Write-Host "Coming in Task 9"
+    <#
+    makes a readable windows health report for this computer
+    #>
+
+    # How many processesto include comes from the JSON config
+    $processCount = $Config.HealthCheck.ProcessCount
+    $eventCount = $Config.HealthCheck.EventCount
+    $line = "=" * 60
+
+    $services  = Get-Service -ErrorAction SilentlyContinue | Sort-Object Status, Name | Select-Object Name, Status, StartType
+    $processes = Get-Process | Sort-Object CPU -Descending | Select-Object -First $processCount Name, Id, @{n='CPUSeconds';e={[math]::Round($_.CPU, 1)}}
+    $events    = Get-WinEvent -FilterHashtable @{ LogName = 'System'; Level = 2, 3 } -MaxEvents $eventCount -ErrorAction SilentlyContinue |
+                 Select-Object TimeCreated, LevelDisplayName, ProviderName, Id, Message
+    $tasks     = Get-ScheduledTask | Where-Object State -eq 'Ready' | Select-Object TaskName, TaskPath
+
+    $report = @(
+        $line
+        "WINDOWS HEALTH AUDIT"
+        $line
+        "Computer Name: $env:COMPUTERNAME"
+        "Report Date:   $(Get-Date)"
+        ""
+        "$line`nSERVICES (name, status, startup type)`n$line"
+        ($services | Format-Table -AutoSize | Out-String -Width 200)
+        "$line`nTOP $processCount PROCESSES BY CPU TIME`n$line"
+        ($processes | Format-Table -AutoSize | Out-String -Width 200)
+        "$line`nLAST $eventCount SYSTEM ERRORS AND WARNINGS`n$line"
+        ($events | Format-List | Out-String -Width 200)
+        "$line`nSCHEDULED TASKS IN READY STATE`n$line"
+        ($tasks | Format-Table -AutoSize | Out-String -Width 200)
+    )
+
+    $report | Out-File "$ReportFolder\windows-health-check.txt"
+    Write-Host "Report saved to Reports\windows-health-check.txt"
 }
 
-# ---------- Menu ----------
+
 
 do {
     Write-Host ""

@@ -1,0 +1,463 @@
+============================================================
+WINDOWS HEALTH AUDIT
+============================================================
+Computer Name: PA-rhain
+Report Date:   12/16/2026 23:24:56
+
+============================================================
+SERVICES (name, status, startup type)
+============================================================
+
+Name                                      Status StartType
+----                                      ------ ---------
+ALG                                      Stopped    Manual
+AppIDSvc                                 Stopped    Manual
+AppMgmt                                  Stopped    Manual
+AppReadiness                             Stopped    Manual
+AppVClient                               Stopped  Disabled
+AxInstSV                                 Stopped    Manual
+BDESVC                                   Stopped    Manual
+BITS                                     Stopped    Manual
+BluetoothUserService_f95af               Stopped    Manual
+BTAGService                              Stopped    Manual
+BthAvctpSvc                              Stopped    Manual
+bthserv                                  Stopped    Manual
+CaptureService_f95af                     Stopped    Manual
+ClipSVC                                  Stopped    Manual
+CloudBackupRestoreSvc_f95af              Stopped    Manual
+COMSysApp                                Stopped    Manual
+ConsentUxUserSvc_f95af                   Stopped    Manual
+CredentialEnrollmentManagerUserSvc_f95af Stopped    Manual
+CscService                               Stopped  Disabled
+dcsvc                                    Stopped    Manual
+defragsvc                                Stopped    Manual
+DeviceAssociationBrokerSvc_f95af         Stopped    Manual
+DeviceAssociationService                 Stopped    Manual
+DeviceInstall                            Stopped    Manual
+DevicePickerUserSvc_f95af                Stopped    Manual
+DevicesFlowUserSvc_f95af                 Stopped    Manual
+DevQueryBroker                           Stopped    Manual
+DmEnrollmentSvc                          Stopped    Manual
+dmwappushservice                         Stopped    Manual
+dot3svc                                  Stopped    Manual
+DsmSvc                                   Stopped    Manual
+EapHost                                  Stopped    Manual
+edgeupdate                               Stopped Automatic
+edgeupdatem                              Stopped    Manual
+EFS                                      Stopped    Manual
+embeddedmode                             Stopped    Manual
+EntAppSvc                                Stopped    Manual
+fdPHost                                  Stopped    Manual
+FDResPub                                 Stopped    Manual
+FrameServer                              Stopped    Manual
+FrameServerMonitor                       Stopped    Manual
+GameInputSvc                             Stopped    Manual
+GraphicsPerfSvc                          Stopped    Manual
+hidserv                                  Stopped    Manual
+hpatchmon                                Stopped    Manual
+HvHost                                   Stopped    Manual
+IKEEXT                                   Stopped    Manual
+InventorySvc                             Stopped Automatic
+KPSSVC                                   Stopped    Manual
+KtmRm                                    Stopped    Manual
+lltdsvc                                  Stopped    Manual
+LocalKdc                                 Stopped    Manual
+LxpSvc                                   Stopped    Manual
+MapsBroker                               Stopped  Disabled
+McpManagementService                     Stopped    Manual
+MicrosoftEdgeElevationService            Stopped    Manual
+MSiSCSI                                  Stopped    Manual
+msiserver                                Stopped    Manual
+NaturalAuthentication                    Stopped    Manual
+NcaSvc                                   Stopped    Manual
+Netlogon                                 Stopped    Manual
+Netman                                   Stopped    Manual
+NetSetupSvc                              Stopped    Manual
+NetTcpPortSharing                        Stopped  Disabled
+NgcCtnrSvc                               Stopped    Manual
+NgcSvc                                   Stopped    Manual
+NlaSvc                                   Stopped    Manual
+NPSMSvc_f95af                            Stopped    Manual
+P9RdrService_f95af                       Stopped    Manual
+PerfHost                                 Stopped    Manual
+PimIndexMaintenanceSvc_f95af             Stopped    Manual
+PolicyAgent                              Stopped    Manual
+PrintDeviceConfigurationService          Stopped    Manual
+PrintNotify                              Stopped    Manual
+PrintScanBrokerService                   Stopped    Manual
+PrintWorkflowUserSvc_f95af               Stopped    Manual
+PushToInstall                            Stopped    Manual
+QWAVE                                    Stopped    Manual
+RasAuto                                  Stopped    Manual
+RasMan                                   Stopped    Manual
+refsdedupsvc                             Stopped    Manual
+RemoteAccess                             Stopped  Disabled
+RemoteRegistry                           Stopped Automatic
+RpcLocator                               Stopped    Manual
+RSoPProv                                 Stopped    Manual
+SCardSvr                                 Stopped    Manual
+ScDeviceEnum                             Stopped    Manual
+SCPolicySvc                              Stopped    Manual
+seclogon                                 Stopped    Manual
+SEMgrSvc                                 Stopped    Manual
+Sense                                    Stopped    Manual
+SensorDataService                        Stopped    Manual
+SensorService                            Stopped    Manual
+SensrSvc                                 Stopped    Manual
+SharedAccess                             Stopped    Manual
+shpamsvc                                 Stopped  Disabled
+smphost                                  Stopped    Manual
+SNMPTrap                                 Stopped    Manual
+sppsvc                                   Stopped Automatic
+SSDPSRV                                  Stopped  Disabled
+ssh-agent                                Stopped  Disabled
+SstpSvc                                  Stopped    Manual
+StiSvc                                   Stopped    Manual
+svsvc                                    Stopped    Manual
+swprv                                    Stopped    Manual
+tapisrv                                  Stopped    Manual
+TieringEngineService                     Stopped    Manual
+TrustedInstaller                         Stopped    Manual
+tzautoupdate                             Stopped  Disabled
+UevAgentService                          Stopped  Disabled
+UnistoreSvc_f95af                        Stopped    Manual
+upnphost                                 Stopped  Disabled
+UserDataSvc_f95af                        Stopped    Manual
+vds                                      Stopped    Manual
+vmicguestinterface                       Stopped    Manual
+vmicrdv                                  Stopped    Manual
+vmicvmsession                            Stopped    Manual
+vmicvss                                  Stopped    Manual
+VSS                                      Stopped    Manual
+WaaSMedicSvc                             Stopped    Manual
+WalletService                            Stopped    Manual
+WarpJITSvc                               Stopped    Manual
+WbioSrvc                                 Stopped    Manual
+wcncsvc                                  Stopped    Manual
+WdiServiceHost                           Stopped    Manual
+WdiSystemHost                            Stopped    Manual
+Wecsvc                                   Stopped    Manual
+WEPHOSTSVC                               Stopped    Manual
+wercplsupport                            Stopped    Manual
+WerSvc                                   Stopped    Manual
+WFDSConMgrSvc                            Stopped    Manual
+WiaRpc                                   Stopped    Manual
+wisvc                                    Stopped    Manual
+WlanSvc                                  Stopped    Manual
+WManSvc                                  Stopped    Manual
+wmiApSrv                                 Stopped    Manual
+WMPNetworkSvc                            Stopped    Manual
+workfolderssvc                           Stopped    Manual
+WPDBusEnum                               Stopped    Manual
+WSearch                                  Stopped  Disabled
+XblAuthManager                           Stopped    Manual
+ZTHELPER                                 Stopped    Manual
+Appinfo                                  Running    Manual
+AppXSvc                                  Running Automatic
+AudioEndpointBuilder                     Running Automatic
+Audiosrv                                 Running Automatic
+BFE                                      Running Automatic
+BrokerInfrastructure                     Running Automatic
+camsvc                                   Running Automatic
+cbdhsvc_f95af                            Running Automatic
+CDPSvc                                   Running Automatic
+CDPUserSvc_f95af                         Running Automatic
+CertPropSvc                              Running    Manual
+CoreMessagingRegistrar                   Running Automatic
+CryptSvc                                 Running Automatic
+DcomLaunch                               Running Automatic
+Dhcp                                     Running Automatic
+DiagTrack                                Running Automatic
+DispBrokerDesktopSvc                     Running Automatic
+DisplayEnhancementService                Running    Manual
+Dnscache                                 Running Automatic
+DoSvc                                    Running    Manual
+DPS                                      Running Automatic
+DsSvc                                    Running    Manual
+EventLog                                 Running Automatic
+EventSystem                              Running Automatic
+FontCache                                Running Automatic
+gpsvc                                    Running Automatic
+InstallService                           Running    Manual
+iphlpsvc                                 Running Automatic
+KeyIso                                   Running    Manual
+LanmanServer                             Running Automatic
+LanmanWorkstation                        Running Automatic
+lfsvc                                    Running    Manual
+LicenseManager                           Running    Manual
+lmhosts                                  Running    Manual
+LSM                                      Running Automatic
+MDCoreSvc                                Running Automatic
+mpssvc                                   Running Automatic
+MSDTC                                    Running Automatic
+NcbService                               Running    Manual
+netprofm                                 Running    Manual
+nsi                                      Running Automatic
+OneSyncSvc_f95af                         Running Automatic
+PcaSvc                                   Running Automatic
+pla                                      Running    Manual
+PlugPlay                                 Running    Manual
+Power                                    Running Automatic
+ProfSvc                                  Running Automatic
+RdAgent                                  Running Automatic
+RmSvc                                    Running    Manual
+RpcEptMapper                             Running Automatic
+RpcSs                                    Running Automatic
+sacsvr                                   Running    Manual
+SamSs                                    Running Automatic
+Schedule                                 Running Automatic
+SecurityHealthService                    Running    Manual
+SENS                                     Running Automatic
+SessionEnv                               Running    Manual
+ShellHWDetection                         Running Automatic
+Spooler                                  Running Automatic
+sshd                                     Running Automatic
+StateRepository                          Running Automatic
+StorSvc                                  Running Automatic
+SysMain                                  Running Automatic
+SystemEventsBroker                       Running Automatic
+TermService                              Running    Manual
+TextInputManagementService               Running Automatic
+Themes                                   Running Automatic
+TimeBrokerSvc                            Running    Manual
+TokenBroker                              Running    Manual
+TrkWks                                   Running Automatic
+UALSVC                                   Running Automatic
+UdkUserSvc_f95af                         Running    Manual
+UmRdpService                             Running    Manual
+UserManager                              Running Automatic
+UsoSvc                                   Running Automatic
+VaultSvc                                 Running    Manual
+vmicheartbeat                            Running    Manual
+vmickvpexchange                          Running    Manual
+vmicshutdown                             Running    Manual
+vmictimesync                             Running    Manual
+W32Time                                  Running Automatic
+Wcmsvc                                   Running Automatic
+WdNisSvc                                 Running    Manual
+WinDefend                                Running Automatic
+WindowsAzureGuestAgent                   Running Automatic
+WinHttpAutoProxySvc                      Running    Manual
+Winmgmt                                  Running Automatic
+WinRM                                    Running Automatic
+wlidsvc                                  Running    Manual
+WpnService                               Running Automatic
+WpnUserService_f95af                     Running Automatic
+WSAIFabricSvc                            Running Automatic
+wuauserv                                 Running    Manual
+
+
+============================================================
+TOP 3 PROCESSES BY CPU TIME
+============================================================
+
+Name      Id CPUSeconds
+----      -- ----------
+Code    8452     172.20
+MsMpEng 2552      91.40
+System     4      76.20
+
+
+============================================================
+LAST 5 SYSTEM ERRORS AND WARNINGS
+============================================================
+
+TimeCreated      : 12/16/2026 10:14:22 PM
+LevelDisplayName : Warning
+ProviderName     : Microsoft-Windows-Time-Service
+Id               : 47
+Message          : Time Provider NtpClient: No valid response has been received from manually configured peer time.windows.com,0x8 after 8 attempts to contact it. This peer will be discarded as a 
+                   time source and NtpClient will attempt to discover a new peer with this DNS name. The error was: The peer is unreachable. 
+
+TimeCreated      : 12/16/2026 10:11:23 PM
+LevelDisplayName : Warning
+ProviderName     : Microsoft-Windows-DistributedCOM
+Id               : 10016
+Message          : The application-specific permission settings do not grant Local Activation permission for the COM Server application with CLSID 
+                   {9EA82395-E31B-41CA-8DF7-EC1CEE7194DF}
+                    and APPID 
+                   {2ED83BAA-B2FD-43B1-99BF-E6149C622692}
+                    to the user NT AUTHORITY\NETWORK SERVICE SID (S-1-5-20) from address LocalHost (Using LRPC) running in the application container Unavailable SID (Unavailable). This security 
+                   permission can be modified using the Component Services administrative tool.
+
+TimeCreated      : 12/16/2026 10:10:59 PM
+LevelDisplayName : Error
+ProviderName     : Microsoft-Windows-TPM-WMI
+Id               : 1040
+Message          : Pre-attestation health checks confirm a critical component has failed, and the device is not expected to pass attestation.
+                    Please see C:\Windows\Logs\MeasuredBoot\0000000011-0000000000.json for detailed information on what checks were made.
+
+TimeCreated      : 12/16/2026 10:10:28 PM
+LevelDisplayName : Error
+ProviderName     : Microsoft-Windows-Hyper-V-Netvsc
+Id               : 51
+Message          : Failed NetVsc VF association with VfSerialNumber (1) FailureReason (Unknown.) Status (The object was not found.)
+
+TimeCreated      : 12/16/2026 10:10:28 PM
+LevelDisplayName : Error
+ProviderName     : Microsoft-Windows-Hyper-V-Netvsc
+Id               : 5
+Message          : Failed to set config parameters on miniport NIC '%2', Status = '%5'
+
+
+============================================================
+SCHEDULED TASKS IN READY STATE
+============================================================
+
+TaskName                                                               TaskPath
+--------                                                               --------
+MicrosoftEdgeUpdateTaskMachineUA{D4108DD9-CF0B-4212-98DE-2D8DA1798F60} \
+.NET Framework NGEN v4.0.30319                                         \Microsoft\Windows\.NET Framework\
+.NET Framework NGEN v4.0.30319 64                                      \Microsoft\Windows\.NET Framework\
+RecoverabilityToastTask                                                \Microsoft\Windows\AccountHealth\
+AD RMS Rights Policy Template Management (Manual)                      \Microsoft\Windows\Active Directory Rights Management Services Client\
+EDP Policy Manager                                                     \Microsoft\Windows\AppID\
+MareBackup                                                             \Microsoft\Windows\Application Experience\
+Microsoft Compatibility Appraiser Exp                                  \Microsoft\Windows\Application Experience\
+PcaPatchDbTask                                                         \Microsoft\Windows\Application Experience\
+SdbinstMergeDbTask                                                     \Microsoft\Windows\Application Experience\
+StartupAppTask                                                         \Microsoft\Windows\Application Experience\
+appuriverifierdaily                                                    \Microsoft\Windows\ApplicationData\
+appuriverifierinstall                                                  \Microsoft\Windows\ApplicationData\
+CleanupTemporaryState                                                  \Microsoft\Windows\ApplicationData\
+DsSvcCleanup                                                           \Microsoft\Windows\ApplicationData\
+Proxy                                                                  \Microsoft\Windows\Autochk\
+BitLocker Encrypt All Drives                                           \Microsoft\Windows\BitLocker\
+BitLocker MDM policy Refresh                                           \Microsoft\Windows\BitLocker\
+UninstallDeviceTask                                                    \Microsoft\Windows\Bluetooth\
+BgTaskRegistrationMaintenanceTask                                      \Microsoft\Windows\BrokerInfrastructure\
+maintenancetasks                                                       \Microsoft\Windows\capabilityaccessmanager\
+AikCertEnrollTask                                                      \Microsoft\Windows\CertificateServicesClient\
+CryptoPolicyTask                                                       \Microsoft\Windows\CertificateServicesClient\
+KeyPreGenTask                                                          \Microsoft\Windows\CertificateServicesClient\
+SystemTask                                                             \Microsoft\Windows\CertificateServicesClient\
+UserTask                                                               \Microsoft\Windows\CertificateServicesClient\
+UserTask-Roam                                                          \Microsoft\Windows\CertificateServicesClient\
+ProactiveScan                                                          \Microsoft\Windows\Chkdsk\
+SyspartRepair                                                          \Microsoft\Windows\Chkdsk\
+CreateObjectTask                                                       \Microsoft\Windows\CloudExperienceHost\
+Backup                                                                 \Microsoft\Windows\CloudRestore\
+Restore                                                                \Microsoft\Windows\CloudRestore\
+Consolidator                                                           \Microsoft\Windows\Customer Experience Improvement Program\
+UsbCeip                                                                \Microsoft\Windows\Customer Experience Improvement Program\
+Data Integrity Check And Scan                                          \Microsoft\Windows\Data Integrity Scan\
+Data Integrity Scan                                                    \Microsoft\Windows\Data Integrity Scan\
+Data Integrity Scan for Crash Recovery                                 \Microsoft\Windows\Data Integrity Scan\
+ScheduledDefrag                                                        \Microsoft\Windows\Defrag\
+Device                                                                 \Microsoft\Windows\Device Information\
+Device User                                                            \Microsoft\Windows\Device Information\
+Metadata Refresh                                                       \Microsoft\Windows\Device Setup\
+HandleCommand                                                          \Microsoft\Windows\DeviceDirectoryClient\
+HandleWnsCommand                                                       \Microsoft\Windows\DeviceDirectoryClient\
+IntegrityCheck                                                         \Microsoft\Windows\DeviceDirectoryClient\
+LocateCommandUserSession                                               \Microsoft\Windows\DeviceDirectoryClient\
+RegisterDeviceAccountChange                                            \Microsoft\Windows\DeviceDirectoryClient\
+RegisterDevicePolicyChange                                             \Microsoft\Windows\DeviceDirectoryClient\
+RegisterDeviceProtectionStateChanged                                   \Microsoft\Windows\DeviceDirectoryClient\
+RegisterDeviceSettingChange                                            \Microsoft\Windows\DeviceDirectoryClient\
+RegisterUserDevice                                                     \Microsoft\Windows\DeviceDirectoryClient\
+Scheduled                                                              \Microsoft\Windows\Diagnosis\
+UnexpectedCodepath                                                     \Microsoft\Windows\Diagnosis\
+DirectXDatabaseUpdater                                                 \Microsoft\Windows\DirectX\
+DXGIAdapterCache                                                       \Microsoft\Windows\DirectX\
+SilentCleanup                                                          \Microsoft\Windows\DiskCleanup\
+Microsoft-Windows-DiskDiagnosticDataCollector                          \Microsoft\Windows\DiskDiagnostic\
+Diagnostics                                                            \Microsoft\Windows\DiskFootprint\
+StorageSense                                                           \Microsoft\Windows\DiskFootprint\
+EDP App Launch Task                                                    \Microsoft\Windows\EDP\
+EDP Auth Task                                                          \Microsoft\Windows\EDP\
+EDP Inaccessible Credentials Task                                      \Microsoft\Windows\EDP\
+StorageCardEncryption Task                                             \Microsoft\Windows\EDP\
+ExploitGuard MDM policy Refresh                                        \Microsoft\Windows\ExploitGuard\
+GovernedFeatureUsageProcessing                                         \Microsoft\Windows\Flighting\FeatureConfig\
+ReconcileConfigs                                                       \Microsoft\Windows\Flighting\FeatureConfig\
+ReconcileFeatures                                                      \Microsoft\Windows\Flighting\FeatureConfig\
+UsageDataFlushing                                                      \Microsoft\Windows\Flighting\FeatureConfig\
+UsageDataReceiver                                                      \Microsoft\Windows\Flighting\FeatureConfig\
+UsageDataReporting                                                     \Microsoft\Windows\Flighting\FeatureConfig\
+RefreshCache                                                           \Microsoft\Windows\Flighting\OneSettings\
+Monitoring                                                             \Microsoft\Windows\Hotpatch\
+InputSettingsRestoreDataAvailable                                      \Microsoft\Windows\input\
+LocalUserSyncDataAvailable                                             \Microsoft\Windows\input\
+MouseSyncDataAvailable                                                 \Microsoft\Windows\input\
+PenSyncDataAvailable                                                   \Microsoft\Windows\input\
+RemoteMouseSyncDataAvailable                                           \Microsoft\Windows\input\
+RemotePenSyncDataAvailable                                             \Microsoft\Windows\input\
+RemoteTouchpadSyncDataAvailable                                        \Microsoft\Windows\input\
+syncpensettings                                                        \Microsoft\Windows\input\
+TouchpadSyncDataAvailable                                              \Microsoft\Windows\input\
+RestoreDevice                                                          \Microsoft\Windows\InstallService\
+ScanForUpdates                                                         \Microsoft\Windows\InstallService\
+ScanForUpdatesAsUser                                                   \Microsoft\Windows\InstallService\
+SmartRetry                                                             \Microsoft\Windows\InstallService\
+Synchronize Language Settings                                          \Microsoft\Windows\International\
+La57Cleanup                                                            \Microsoft\Windows\Kernel\
+Installation                                                           \Microsoft\Windows\LanguageComponentsInstaller\
+ReconcileLanguageResources                                             \Microsoft\Windows\LanguageComponentsInstaller\
+TempSignedLicenseExchange                                              \Microsoft\Windows\License Manager\
+WindowsActionDialog                                                    \Microsoft\Windows\Location\
+WinSAT                                                                 \Microsoft\Windows\Maintenance\
+Cellular                                                               \Microsoft\Windows\Management\Provisioning\
+Logon                                                                  \Microsoft\Windows\Management\Provisioning\
+LPRemove                                                               \Microsoft\Windows\MUI\
+NcsiIdentifyUserProxies                                                \Microsoft\Windows\Network Connectivity Status Indicator\
+PCR Prediction Framework Firmware Update Task                          \Microsoft\Windows\PCRPF\
+Secure-Boot-Update                                                     \Microsoft\Windows\PI\
+Sqm-Tasks                                                              \Microsoft\Windows\PI\
+Device Install Group Policy                                            \Microsoft\Windows\Plug and Play\
+Device Install Reboot Required                                         \Microsoft\Windows\Plug and Play\
+Sysprep Generalize Drivers                                             \Microsoft\Windows\Plug and Play\
+AnalyzeSystem                                                          \Microsoft\Windows\Power Efficiency Diagnostics\
+PrinterCleanupTask                                                     \Microsoft\Windows\Printing\
+LoginCheck                                                             \Microsoft\Windows\PushToInstall\
+Registration                                                           \Microsoft\Windows\PushToInstall\
+MobilityManager                                                        \Microsoft\Windows\Ras\
+VerifyWinRE                                                            \Microsoft\Windows\RecoveryEnvironment\
+Initialization                                                         \Microsoft\Windows\ReFsDedupSvc\
+RegIdleBackup                                                          \Microsoft\Windows\Registry\
+CleanupOldPerfLogs                                                     \Microsoft\Windows\Server Manager\
+ServerManager                                                          \Microsoft\Windows\Server Manager\
+StartComponentCleanup                                                  \Microsoft\Windows\Servicing\
+CreateObjectTask                                                       \Microsoft\Windows\Shell\
+IndexerAutomaticMaintenance                                            \Microsoft\Windows\Shell\
+UpdateUserPictureTask                                                  \Microsoft\Windows\Shell\
+UpdateUserPictureTaskContained                                         \Microsoft\Windows\Shell\
+Configuration                                                          \Microsoft\Windows\Software Inventory Logging\
+SvcRestartTask                                                         \Microsoft\Windows\SoftwareProtectionPlatform\
+SpaceAgentTask                                                         \Microsoft\Windows\SpacePort\
+SpaceManagerTask                                                       \Microsoft\Windows\SpacePort\
+SpeechModelDownloadTask                                                \Microsoft\Windows\Speech\
+MaintenanceTasks                                                       \Microsoft\Windows\StateRepository\
+Storage Tiers Management Initialization                                \Microsoft\Windows\Storage Tiers Management\
+Interactive                                                            \Microsoft\Windows\Task Manager\
+MsCtfMonitor                                                           \Microsoft\Windows\TextServicesFramework\
+ForceSynchronizeTime                                                   \Microsoft\Windows\Time Synchronization\
+SynchronizeTime                                                        \Microsoft\Windows\Time Synchronization\
+SynchronizeTimeZone                                                    \Microsoft\Windows\Time Zone\
+Tpm-HASCertRetr                                                        \Microsoft\Windows\TPM\
+Tpm-Maintenance                                                        \Microsoft\Windows\TPM\
+Tpm-PreAttestationHealthCheck                                          \Microsoft\Windows\TPM\
+Report policies                                                        \Microsoft\Windows\UpdateOrchestrator\
+Schedule Scan                                                          \Microsoft\Windows\UpdateOrchestrator\
+Schedule Scan Static Task                                              \Microsoft\Windows\UpdateOrchestrator\
+Schedule Work                                                          \Microsoft\Windows\UpdateOrchestrator\
+USO_UxBroker                                                           \Microsoft\Windows\UpdateOrchestrator\
+UUS Failover Task                                                      \Microsoft\Windows\UpdateOrchestrator\
+UPnPHostConfig                                                         \Microsoft\Windows\UPnP\
+Windows Defender Cache Maintenance                                     \Microsoft\Windows\Windows Defender\
+Windows Defender Cleanup                                               \Microsoft\Windows\Windows Defender\
+Windows Defender Scheduled Scan                                        \Microsoft\Windows\Windows Defender\
+Windows Defender Verification                                          \Microsoft\Windows\Windows Defender\
+QueueReporting                                                         \Microsoft\Windows\Windows Error Reporting\
+BfeOnServiceStartTypeChange                                            \Microsoft\Windows\Windows Filtering Platform\
+UpdateLibrary                                                          \Microsoft\Windows\Windows Media Sharing\
+InitialConfiguration                                                   \Microsoft\Windows\WindowsAI\Settings\
+Calibration Loader                                                     \Microsoft\Windows\WindowsColorSystem\
+Refresh Group Policy Cache                                             \Microsoft\Windows\WindowsUpdate\
+Scheduled Start                                                        \Microsoft\Windows\WindowsUpdate\
+MoProfileManagement                                                    \Microsoft\Windows\WlanSvc\
+Work Folders Logon Synchronization                                     \Microsoft\Windows\Work Folders\
+Work Folders Maintenance Work                                          \Microsoft\Windows\Work Folders\
+OobeDiscovery                                                          \Microsoft\Windows\WwanSvc\
+
+
