@@ -11,12 +11,54 @@ Settings come from toolkit-config.json so the code doesnt need to change.
 $Config = Get-Content "$PSScriptRoot\toolkit-config.json" -Raw | ConvertFrom-Json
 $ReportFolder = "$PSScriptRoot\$($Config.ReportDirectory)"
 
-# ---------- Functions (placeholders, filled in later tasks) ----------
 
 function Invoke-EmployeeOnboarding {
+    <#
+    .SYNOPSIS
+    Creates AD accounts from a new employee CSV
+    #>
     param([string]$CsvPath)
-    Write-Host "Coming in Task 4"
+
+    if (-not (Test-Path $CsvPath)) { Write-Host "File not found: $CsvPath"; return }
+
+    $password = Read-Host "Initial password" -AsSecureString
+
+    $results = foreach ($emp in Import-Csv $CsvPath) {
+        $username = ""
+        $email = ""
+        $dept = $Config.Departments | Where-Object Name -eq $emp.Department
+
+        if (-not ($emp.FirstName -and $emp.LastName -and $emp.Department -and $emp.Title)) {
+            $result = "Skipped - missing information"
+        }
+        elseif (-not $dept) {
+            $result = "Skipped - invalid department"
+        }
+        else {
+            $username = ($emp.FirstName.Substring(0, 1) + $emp.LastName).ToLower()
+            $email = "$($emp.FirstName).$($emp.LastName)@$($Config.EmailDomain)".ToLower()
+
+            if (Get-ADUser -Filter "SamAccountName -eq '$username'") {
+                $result = "Already exists"
+            }
+            else {
+                New-ADUser -Name "$($emp.FirstName) $($emp.LastName)" -SamAccountName $username -EmailAddress $email -Department $dept.Name -Title $emp.Title -Path $dept.OU -AccountPassword $password -Enabled $true
+                Add-ADGroupMember -Identity $dept.Group -Members $username
+
+                # Verify the account is enabled and in the group
+                $user = Get-ADUser $username -Properties MemberOf
+                if ($user.Enabled -and ($user.MemberOf -match $dept.Group)) { $result = "Created" } else { $result = "Failed" }
+            }
+        }
+
+        Write-Host "$($emp.FirstName) $($emp.LastName): $result"
+        [PSCustomObject]@{ Username = $username; Department = $emp.Department; Email = $email; Result = $result }
+    }
+
+    $results | Export-Csv "$ReportFolder\onboarding-report.csv"
+    Write-Host "Report saved to Reports\onboarding-report.csv"
 }
+
 
 function Update-EmployeeAccount {
     param([string]$CsvPath)
