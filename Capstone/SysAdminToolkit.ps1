@@ -182,8 +182,34 @@ function Export-ADAuditReport {
 }
 
 function Get-DiskReport {
-    param([string]$ComputerName)
-    Write-Host "Coming in Task 8"
+    <#
+    Reports free disk space and flags disks below the configured amount.
+    ComputerName
+    The computer to check it defaults to this computer
+    #>
+    param([string]$ComputerName = $env:COMPUTERNAME)
+
+    #comes from the JSON config
+    $threshold = $Config.HealthCheck.MinimumFreeDiskPercent
+
+    $results = foreach ($disk in Get-CimInstance Win32_LogicalDisk -ComputerName $ComputerName -Filter "DriveType=3") {
+        $percentFree = [math]::Round($disk.FreeSpace / $disk.Size * 100, 1)
+        $status = "OK"
+        if ($percentFree -lt $threshold) { $status = "LOW - below $threshold%" }
+
+        [PSCustomObject]@{
+            ComputerName = $ComputerName
+            Drive        = $disk.DeviceID
+            SizeGB       = [math]::Round($disk.Size / 1GB, 1)
+            FreeGB       = [math]::Round($disk.FreeSpace / 1GB, 1)
+            PercentFree  = $percentFree
+            Status       = $status
+        }
+    }
+
+    $results | Format-Table -AutoSize | Out-Host
+    $results | Export-Csv "$ReportFolder\disk-report.csv"
+    Write-Host "Report saved to Reports\disk-report.csv"
 }
 
 function Get-WindowsHealthAudit {
