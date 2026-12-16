@@ -1,9 +1,8 @@
 <#
-.SYNOPSIS
-Systems Administration Toolkit - one menu for routine admin tasks.
-.DESCRIPTION
-Settings come from toolkit-config.json so the code doesnt need to change.
-.EXAMPLE
+Systems Administration Toolkit - one menu for routine admin tasks
+DESCRIPTION
+Settings come from toolkit-config.json so the code doesnt need to change
+EXAMPLE
 .\SysAdminToolkit.ps1
 #>
 
@@ -14,7 +13,6 @@ $ReportFolder = "$PSScriptRoot\$($Config.ReportDirectory)"
 
 function Invoke-EmployeeOnboarding {
     <#
-    .SYNOPSIS
     Creates AD accounts from a new employee CSV
     #>
     param([string]$CsvPath)
@@ -61,8 +59,32 @@ function Invoke-EmployeeOnboarding {
 
 
 function Update-EmployeeAccount {
+    <#
+    
+    Updates title and officePhone for existing employees from a CSV
+    #>
     param([string]$CsvPath)
-    Write-Host "Coming in Task 5"
+
+    if (-not (Test-Path $CsvPath)) { Write-Host "File not found: $CsvPath"; return }
+
+    $results = foreach ($row in Import-Csv $CsvPath) {
+        if (-not (Get-ADUser -Filter "SamAccountName -eq '$($row.Username)'")) {
+            $result = "Not found"
+        }
+        else {
+            Set-ADUser $row.Username -Title $row.Title -OfficePhone $row.OfficePhone
+
+            # Verify the changes got applied
+            $user = Get-ADUser $row.Username -Properties Title, OfficePhone
+            if ($user.Title -eq $row.Title -and $user.OfficePhone -eq $row.OfficePhone) { $result = "Updated" } else { $result = "Failed" }
+        }
+
+        Write-Host "$($row.Username): $result"
+        [PSCustomObject]@{ Username = $row.Username; Title = $row.Title; OfficePhone = $row.OfficePhone; Result = $result }
+    }
+
+    $results | Export-Csv "$ReportFolder\employee-updates-report.csv"
+    Write-Host "Report saved to Reports\employee-updates-report.csv"
 }
 
 function Disable-EmployeeAccount {
