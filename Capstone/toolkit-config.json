@@ -1,0 +1,27 @@
+{
+    "Organization": "NWTC",
+    "EmailDomain": "nwtc.local",
+    "Departments": [
+        {
+            "Name": "IT",
+            "OU": "OU=IT,OU=Departments,DC=nwtc,DC=local",
+            "Group": "IT_Users"
+        },
+        {
+            "Name": "HR",
+            "OU": "OU=HR,OU=Departments,DC=nwtc,DC=local",
+            "Group": "HR_Users"
+        },
+        {
+            "Name": "Finance",
+            "OU": "OU=Finance,OU=Departments,DC=nwtc,DC=local",
+            "Group": "Finance_Users"
+        }
+    ],
+    "HealthCheck": {
+        "EventCount": 5,
+        "ProcessCount": 5,
+        "MinimumFreeDiskPercent": 20
+    },
+    "ReportDirectory": "Reports"
+}
