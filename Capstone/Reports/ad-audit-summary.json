@@ -1,0 +1,10 @@
+{
+  "ReportDate": "2026-12-16",
+  "Domain": "nwtc.local",
+  "TotalUsers": 109,
+  "EnabledUsers": 104,
+  "DisabledUsers": 5,
+  "IncompleteUsers": 7,
+  "EmptySecurityGroups": 0,
+  "TotalComputers": 48
+}

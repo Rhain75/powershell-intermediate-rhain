@@ -127,7 +127,58 @@ function Disable-EmployeeAccount {
 }
 
 function Export-ADAuditReport {
-    Write-Host "Coming in Task 7"
+    <#
+    Creates CSV reports and a JSON summary about Active Directory
+    #>
+
+    # All users except the built in ones
+    $users = @(Get-ADUser -Filter * -Properties Department, EmailAddress, OfficePhone |
+        Where-Object { $_.DistinguishedName -notlike "*,CN=Users,DC=*" })
+
+    # Disabled accounts
+    $disabled = @($users | Where-Object { -not $_.Enabled } |
+        Select-Object @{n='Username';e={$_.SamAccountName}}, Name, Department)
+
+    # Accounts missing Department, EmailAddress, and OfficePhone
+    $incomplete = @(foreach ($u in $users) {
+        $missing = @()
+        if (-not $u.Department)   { $missing += 'Department' }
+        if (-not $u.EmailAddress) { $missing += 'EmailAddress' }
+        if (-not $u.OfficePhone)  { $missing += 'OfficePhone' }
+        if ($missing) { [PSCustomObject]@{ Username = $u.SamAccountName; Missing = $missing -join ', ' } }
+    })
+
+    # Security groups with no members
+    $emptyGroups = @(Get-ADGroup -Filter "GroupCategory -eq 'Security'" -Properties Members |
+        Where-Object { $_.Members.Count -eq 0 -and $_.DistinguishedName -notlike "*,CN=Builtin,DC=*" -and $_.DistinguishedName -notlike "*,CN=Users,DC=*" } |
+        Select-Object @{n='GroupName';e={$_.Name}})
+
+    # Computer inventory
+    $computers = @(Get-ADComputer -Filter * -Properties OperatingSystem | Select-Object Name, OperatingSystem)
+
+    # the four CSV reports
+    $disabled    | Export-Csv "$ReportFolder\disabled-users.csv"
+    $incomplete  | Export-Csv "$ReportFolder\incomplete-users.csv"
+    $emptyGroups | Export-Csv "$ReportFolder\empty-groups.csv"
+    $computers   | Export-Csv "$ReportFolder\computer-inventory.csv"
+
+    # JSON summary with totals from AD
+    [PSCustomObject]@{
+        ReportDate          = Get-Date -Format 'yyyy-MM-dd'
+        Domain              = (Get-ADDomain).DNSRoot
+        TotalUsers          = $users.Count
+        EnabledUsers        = @($users | Where-Object Enabled).Count
+        DisabledUsers       = $disabled.Count
+        IncompleteUsers     = $incomplete.Count
+        EmptySecurityGroups = $emptyGroups.Count
+        TotalComputers      = $computers.Count
+    } | ConvertTo-Json | Set-Content "$ReportFolder\ad-audit-summary.json"
+
+    Write-Host "Disabled users:   $($disabled.Count)"
+    Write-Host "Incomplete users: $($incomplete.Count)"
+    Write-Host "Empty groups:     $($emptyGroups.Count)"
+    Write-Host "Computers:        $($computers.Count)"
+    Write-Host "Reports saved to the Reports folder"
 }
 
 function Get-DiskReport {
