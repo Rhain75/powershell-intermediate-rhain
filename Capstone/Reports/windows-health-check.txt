@@ -2,7 +2,7 @@
 WINDOWS HEALTH AUDIT
 ============================================================
 Computer Name: PA-rhain
-Report Date:   12/16/2026 23:24:56
+Report Date:   12/16/2026 23:39:08
 
 ============================================================
 SERVICES (name, status, startup type)
@@ -15,6 +15,7 @@ AppIDSvc                                 Stopped    Manual
 AppMgmt                                  Stopped    Manual
 AppReadiness                             Stopped    Manual
 AppVClient                               Stopped  Disabled
+AppXSvc                                  Stopped Automatic
 AxInstSV                                 Stopped    Manual
 BDESVC                                   Stopped    Manual
 BITS                                     Stopped    Manual
@@ -144,6 +145,7 @@ WFDSConMgrSvc                            Stopped    Manual
 WiaRpc                                   Stopped    Manual
 wisvc                                    Stopped    Manual
 WlanSvc                                  Stopped    Manual
+wlidsvc                                  Stopped    Manual
 WManSvc                                  Stopped    Manual
 wmiApSrv                                 Stopped    Manual
 WMPNetworkSvc                            Stopped    Manual
@@ -153,7 +155,6 @@ WSearch                                  Stopped  Disabled
 XblAuthManager                           Stopped    Manual
 ZTHELPER                                 Stopped    Manual
 Appinfo                                  Running    Manual
-AppXSvc                                  Running Automatic
 AudioEndpointBuilder                     Running Automatic
 Audiosrv                                 Running Automatic
 BFE                                      Running Automatic
@@ -240,7 +241,6 @@ WindowsAzureGuestAgent                   Running Automatic
 WinHttpAutoProxySvc                      Running    Manual
 Winmgmt                                  Running Automatic
 WinRM                                    Running Automatic
-wlidsvc                                  Running    Manual
 WpnService                               Running Automatic
 WpnUserService_f95af                     Running Automatic
 WSAIFabricSvc                            Running Automatic
@@ -248,14 +248,16 @@ wuauserv                                 Running    Manual
 
 
 ============================================================
-TOP 3 PROCESSES BY CPU TIME
+TOP 5 PROCESSES BY CPU TIME
 ============================================================
 
 Name      Id CPUSeconds
 ----      -- ----------
-Code    8452     172.20
-MsMpEng 2552      91.40
-System     4      76.20
+Code    8452     225.40
+MsMpEng 2552     107.70
+System     4      83.40
+Code    8996      65.00
+Code    2948      54.20
 
 
 ============================================================
